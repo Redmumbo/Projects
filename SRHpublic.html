@@ -335,10 +335,28 @@ html[data-device=desktop] #hub .big{padding:22px 18px}
 #hub .tbar{gap:8px;flex-wrap:wrap}
 #hub .idrow input{min-width:0}
 html[data-device=mobile] #hub .stats .stat{min-width:calc(50% - 8px)}
+
+/* LCS arranged reviewer tab */
+.arr-h{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.arr-d{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;box-shadow:var(--sh)}
+.arr-d>summary{cursor:pointer;padding:13px 16px;font-weight:700;list-style:none}
+.arr-d>summary::-webkit-details-marker{display:none}
+.arr-d>summary:after{content:"＋";float:right;color:var(--acc)}
+.arr-d[open]>summary:after{content:"－"}
+.arr-b{padding:0 18px 14px}
+.arr-b h4{margin:1em 0 .3em;color:var(--acc);font-size:.98rem}
+.arr-b ul,.arr-b ol{margin:.3em 0;padding-left:22px}.arr-b li{margin:.3em 0}
+.arr-b table{width:100%;border-collapse:collapse;font-size:.92rem}
+.arr-b th,.arr-b td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.arr-b th{background:var(--acc2)}
+/* quiz tab */
+
+.arr-go{margin:6px 0 14px}
 </style>
 </head>
 <body>
 <div id="hub"></div>
+<script type="application/json" id="arrdata">{"intro": "<p>LIFE AND CAREER SKILLS<\/p>\n<p>TERM 2 REVIEWER<\/p>\n<p>GRADE 11 • SY 2026–2027 • SAN MIGUEL NATIONAL HIGH SCHOOL<\/p>\n<p>Study Guide: Understand, Apply, and Evaluate<\/p>\n<p>This reviewer organizes the eight topics from the provided Term 2 reviewer. Focus on understanding the meaning of each term, recognizing practical examples, and applying the ideas to workplace and career situations.<\/p>\n", "secs": [{"t": "1. Career Exploration", "h": "<h4>Important Concepts and Terms<\/h4>\n<ul>\n<li>Career planning – a continuing process of matching personal strengths, interests, values, and opportunities with future goals.<\/li>\n<li>Interest – something you enjoy.<\/li>\n<li>Skill – an ability you can perform.<\/li>\n<li>Aptitude – potential for learning a particular ability.<\/li>\n<li>Values – what matters to you, such as stability, service, or independence.<\/li>\n<li>Pathway requirements – admission rules, courses, certificates, and access to training.<\/li>\n<\/ul>\n<h4>Important Details<\/h4>\n<ul>\n<li>Explore both interests and skills instead of relying on only one.<\/li>\n<li>Compare expected benefits with actual expenses, such as transportation, equipment, and tuition.<\/li>\n<li>Avoid gender stereotypes. Judge career suitability through competencies.<\/li>\n<li>Consider personal values, family advice, course accessibility, and long-term goals together.<\/li>\n<li>Before accepting a scholarship, check what it covers, remaining fees, travel, equipment, eligibility, and expected career benefits.<\/li>\n<\/ul>\n<h4>Application<\/h4>\n<ul>\n<li>A learner who enjoys helping others and is skilled in computer editing may explore a career in educational media.<\/li>\n<\/ul>\n<h4>Beyond the Exam<\/h4>\n<ul>\n<li>Career ladder – emphasizes upward advancement.<\/li>\n<li>Career lattice – allows sideways and upward career moves.<\/li>\n<li>Portfolio – a collection of work samples that demonstrates abilities.<\/li>\n<li>Informational interview – a conversation with someone who performs a job to learn about that work.<\/li>\n<li>Skills inventory – a list of current abilities and areas for improvement.<\/li>\n<li>Decision matrix – a simple tool for comparing two possible careers.<\/li>\n<\/ul>"}, {"t": "2. Employment and Growth", "h": "<h4>Types of Work Arrangements<\/h4>\n<ul>\n<li>Project-based – work tied to a defined assignment.<\/li>\n<li>Part-time – fewer working hours than a comparable full-time role.<\/li>\n<li>Self-employment – managing clients, tools, expenses, and variable earnings.<\/li>\n<li>Continuing role – ongoing work; promotion is not automatic.<\/li>\n<li>Compressed workweek – fewer, longer workdays.<\/li>\n<li>Probationary work – involves assessment of suitability for a role.<\/li>\n<li>Remote work – describes work location, not employment status.<\/li>\n<li>Flexible scheduling – changes when work is performed.<\/li>\n<\/ul>\n<h4>Important Concepts<\/h4>\n<ul>\n<li>Career mentoring – guidance from an experienced person.<\/li>\n<li>Transfer of learning – applying acquired knowledge or skills to actual tasks. A certificate alone does not demonstrate application.<\/li>\n<li>Career advancement – promotion depends on verified qualifications, performance, available positions, and organizational criteria.<\/li>\n<li>Training is useful when improved performance can be observed.<\/li>\n<\/ul>\n<h4>Computations and Examples<\/h4>\n<ul>\n<li>Amount left after listed work costs = Pay − Work expenses.<\/li>\n<li>Example: ₱18,000 − ₱3,000 = ₱15,000.<\/li>\n<li>Job X: ₱20,000 pay − ₱5,000 work costs = ₱15,000.<\/li>\n<li>Job Y: ₱18,000 pay − ₱2,000 work costs = ₱16,000.<\/li>\n<li>Job Y leaves ₱1,000 more. Compare benefits and job security separately.<\/li>\n<\/ul>\n<h4>Decision Guide<\/h4>\n<ul>\n<li>Compare take-home resources, travel time, equipment costs, schedule compatibility, and opportunities for learning.<\/li>\n<li>A higher salary or a training offer alone does not automatically make a job the best choice.<\/li>\n<\/ul>"}, {"t": "3. Rights, Safety, and Ergonomics", "h": "<h4>Rights and Fair Treatment<\/h4>\n<ul>\n<li>Fair compensation – compare pay records with agreed terms and request clarification about discrepancies.<\/li>\n<li>Non-discrimination – assess people fairly using relevant qualifications.<\/li>\n<li>Rest entitlement – reasonable rest supports health and sustainable productivity.<\/li>\n<\/ul>\n<h4>Safety and Ergonomics<\/h4>\n<ul>\n<li>Ergonomics – adapting work to human needs through suitable workstation design, posture, and reduced repetitive strain.<\/li>\n<li>Ergonomics supports comfort and productivity, but it does not replace other safety measures.<\/li>\n<li>Near miss – an event that could have caused harm but did not.<\/li>\n<li>Continue reporting even when incident counts decline; zero reports do not prove zero risk.<\/li>\n<\/ul>\n<h4>Safety Responsibilities and Practices<\/h4>\n<ul>\n<li>Report unsafe conditions, follow established procedures, and use required protective equipment.<\/li>\n<li>During emergencies, follow approved evacuation procedures and the designated safety lead.<\/li>\n<li>During a typhoon, verify official instructions instead of following rumors or risking a flooded route.<\/li>\n<li>Adjust chair height, keep wrists neutral, place frequently used tools within reach, and alternate repetitive tasks.<\/li>\n<li>Keep the screen near eye level, support the lower back, and change position periodically.<\/li>\n<li>A decline in near-miss reports may reflect improved safety or incomplete reporting. Investigate before concluding.<\/li>\n<\/ul>\n<h4>Fair Workplace Decisions<\/h4>\n<ul>\n<li>Use relevant competencies rather than gender, hometown, or popularity when evaluating applicants.<\/li>\n<li>Discuss a pay discrepancy privately using the contract, payslip, and attendance records.<\/li>\n<\/ul>\n<h4>Beyond the Exam<\/h4>\n<ul>\n<li>Hazard – a potential source of harm.<\/li>\n<li>Risk – considers the likelihood and severity of harm.<\/li>\n<li>PPE – personal protective equipment. Use it as instructed alongside other safety controls.<\/li>\n<li>A handover note records unfinished tasks for the next worker.<\/li>\n<li>An assertive response states a concern clearly without attacking others.<\/li>\n<li>A workplace checklist helps prevent forgotten duties.<\/li>\n<\/ul>"}, {"t": "4. Professional Conduct", "h": "<h4>Important Concepts<\/h4>\n<ul>\n<li>Punctuality – arriving on time and ready to work.<\/li>\n<li>Attendance and reliability – reporting absences, confirming duties, meeting deadlines, and completing agreed tasks.<\/li>\n<li>Workplace etiquette – manners, shared-space behavior, and respectful communication.<\/li>\n<li>Grooming – dressing appropriately for the task, including protective clothing and secured hair when required.<\/li>\n<li>Accountability – accepting responsibility for actions and correcting mistakes.<\/li>\n<li>Professional competence – combines technical skills, dependable attendance, task quality, respectful behavior, and willingness to improve.<\/li>\n<\/ul>\n<h4>Professional Practices<\/h4>\n<ul>\n<li>Plan around travel delays and notify supervisors promptly. Completing work does not excuse habitual lateness.<\/li>\n<li>Unreported absences can burden coworkers, but one incident alone does not prove incompetence.<\/li>\n<li>Challenge ideas, not people; listen actively.<\/li>\n<li>If a deadline may be missed, notify the supervisor, explain the problem, and agree on a realistic next step.<\/li>\n<li>For respectful disagreement, listen, acknowledge the other view, present evidence, and propose a solution.<\/li>\n<li>Respect does not require agreeing with the majority.<\/li>\n<\/ul>"}, {"t": "5. Workplace Communication", "h": "<h4>Important Concepts<\/h4>\n<ul>\n<li>Choose a communication channel suited to the purpose: a private meeting for sensitive concerns and a professional message for routine requests.<\/li>\n<li>Active listening and constructive feedback support clear communication.<\/li>\n<li>Confidentiality – verify authority and permitted purpose before sharing personal information.<\/li>\n<li>Information verification – consult primary records and official sources rather than forwarding viral or unverified claims.<\/li>\n<li>Digital responsibility – check the recipient’s authorization and intended use before sharing confidential records.<\/li>\n<\/ul>\n<h4>Writing a Professional Message<\/h4>\n<ul>\n<li>State the task and deadline politely and clearly.<\/li>\n<li>Example: “Good morning. May I request the inventory report by 3 p.m. today? Thank you.”<\/li>\n<li>Include a clear request, deadline, and courteous tone. Avoid threats, vague instructions, and public criticism.<\/li>\n<\/ul>\n<h4>Choosing a Communication Channel<\/h4>\n<ul>\n<li>Written messages are useful for routine instructions and deadlines.<\/li>\n<li>A private conversation allows sensitive concerns to be clarified.<\/li>\n<li>Confirm understanding and record agreed next steps when appropriate.<\/li>\n<li>If a claim about public funds appears online, consult the original official record before forwarding it.<\/li>\n<\/ul>"}, {"t": "6. Resource Management", "h": "<h4>Important Concepts and Terms<\/h4>\n<ul>\n<li>Prioritization – ranking tasks by urgency and importance.<\/li>\n<li>Resource allocation – assigning people, time, money, or materials to tasks.<\/li>\n<li>Optimization – reducing waste while maintaining quality.<\/li>\n<li>Stewardship – responsibly tracking, protecting, and maintaining shared resources.<\/li>\n<li>Task dependency – an activity must wait for a prerequisite.<\/li>\n<li>Efficiency – using fewer resources for a result.<\/li>\n<li>Effectiveness – achieving the intended result.<\/li>\n<\/ul>\n<h4>Practical Applications<\/h4>\n<ul>\n<li>For a school event, rank safety supplies first (prioritization), assign staff to stations (allocation), reuse suitable materials (optimization), and record and maintain equipment (stewardship).<\/li>\n<li>Example of task dependency: check supplies → assemble materials → pack → inspect.<\/li>\n<li>Add sequential task durations to estimate total completion time.<\/li>\n<li>Example: 15 minutes + 40 minutes + 20 minutes + 10 minutes = 85 minutes.<\/li>\n<li>Do not begin a dependent task before its prerequisite is complete.<\/li>\n<li>Cutting costs is not optimization if accuracy, safety, or quality suffers.<\/li>\n<\/ul>\n<h4>Reading and Interpreting Data<\/h4>\n<ul>\n<li>Check labels, units, dates, and trends.<\/li>\n<li>If reports fall from 8 to 2, the decrease is 6 reports or 75%. This describes recorded data, not necessarily the true change in hazards.<\/li>\n<li>A decline in near-miss counts may suggest improvement, but reporting quality and working conditions must also be reviewed.<\/li>\n<li>A graph of exercise minutes cannot establish a change in exam scores without score data.<\/li>\n<\/ul>\n<h4>Beyond the Exam<\/h4>\n<ul>\n<li>Delegation – assigning responsibility for a task while retaining appropriate oversight.<\/li>\n<li>Inventory – a record of item quantities, condition, and location.<\/li>\n<li>Contingency buffer – extra time or materials reserved for unexpected delays.<\/li>\n<li>Urgent-important matrix – separates immediate priorities from tasks that can be scheduled, delegated, or removed.<\/li>\n<li>Use a checklist to verify quality before releasing finished work.<\/li>\n<\/ul>"}, {"t": "7. Wellness and Work-Life Balance", "h": "<h4>Important Concepts<\/h4>\n<ul>\n<li>Work-life balance – managing work or study, rest, leisure, and personal needs.<\/li>\n<li>Brief walks, gentle stretching, recreational cycling, and dance can support well-being without sacrificing sleep or responsibilities.<\/li>\n<li>A sustainable program adapts intensity gradually, accommodates different abilities and interests, and offers seated alternatives when appropriate.<\/li>\n<li>If fatigue increases, reassess intensity, recovery, and obligations.<\/li>\n<\/ul>\n<h4>Monitoring and Interpreting Activity<\/h4>\n<ul>\n<li>Track activity duration, fatigue, and task completion to evaluate progress.<\/li>\n<li>Increasing activity minutes indicate a rising trend, not proof of unrelated outcomes.<\/li>\n<li>Example: weekly movement totals of 40, 65, 80, and 110 minutes show an overall increase of 70 minutes.<\/li>\n<li>These totals do not establish improved grades, fitness, or productivity without relevant outcome data.<\/li>\n<\/ul>\n<h4>Maintaining Balance<\/h4>\n<ul>\n<li>Choose activities that suit your ability and schedule.<\/li>\n<li>Monitor fatigue, sleep, and completed responsibilities; modify the plan if recovery or daily duties suffer.<\/li>\n<li>A gradual increase is preferable to sudden intensive exercise.<\/li>\n<li>Choose enjoyable activities, include recovery periods, and adjust the routine to individual capacity.<\/li>\n<li>Leisure is voluntary recreation, not an additional work obligation.<\/li>\n<\/ul>\n<h4>Beyond the Exam<\/h4>\n<ul>\n<li>FITT principle – Frequency, Intensity, Time, and Type guide activity planning.<\/li>\n<\/ul>"}, {"t": "8. Career Action Plan (CAP)", "h": "<h4>Important Concepts<\/h4>\n<ul>\n<li>Career Action Plan (CAP) – a flexible roadmap linking goals, actions, resources, and review points.<\/li>\n<li>Who I am – identifies strengths, values, and interests.<\/li>\n<li>Who shapes my journey – includes family, teachers, and mentors as social influences.<\/li>\n<li>Environmental factors – include labor demand, technology, and access to training.<\/li>\n<li>SMART goals – Specific, Measurable, Achievable, Relevant, and Time-bound.<\/li>\n<li>Career lattice – movement across related roles using transferable skills.<\/li>\n<li>Contingency planning – preparing a feasible alternative pathway.<\/li>\n<\/ul>\n<h4>Creating and Reviewing a CAP<\/h4>\n<ol type=\"1\">\n<li>Identify a clear career or learning goal.<\/li>\n<li>List the required training, budget, available support, and needed resources.<\/li>\n<li>Set concrete tasks, measurable outputs, and a review date.<\/li>\n<li>Identify support persons and deadlines.<\/li>\n<li>Protect time for rest and exercise.<\/li>\n<li>Measure actual progress against the goal, seek feedback, and update the plan when barriers arise.<\/li>\n<\/ol>\n<ul>\n<li>Example SMART goal: finish three practice layouts and obtain feedback within six weeks.<\/li>\n<li>If software is unavailable, explore school facilities, free alternatives, or another feasible training route.<\/li>\n<li>A CAP review checklist includes the goal, required training, budget, available support, measurable output, and review date.<\/li>\n<li>Verify employment claims through official providers and labor-market information. A popular course, viral testimonial, or advertised job guarantee is not sufficient evidence.<\/li>\n<\/ul>\n<h4>Beyond the Exam<\/h4>\n<ul>\n<li>SWOT analysis – Strengths, Weaknesses, Opportunities, and Threats; helps assess career choices.<\/li>\n<li>Progress journal – records completed actions, barriers, and next steps so plans can be adjusted.<\/li>\n<li>Transferable skill – a skill, such as communication or problem-solving, that is useful across different jobs.<\/li>\n<li>Personal learning plan – identifies skills to develop and evidence of progress.<\/li>\n<\/ul>"}, {"t": "QUICK REVIEW: KEY DISTINCTIONS", "h": "<table>\n\n<thead>\n<tr class=\"header\">\n<th>Concepts<\/th>\n<th>Difference<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr class=\"odd\">\n<td>Interest vs. Skill<\/td>\n<td>Interest = what you enjoy; Skill = what you can do.<\/td>\n<\/tr>\n<tr class=\"even\">\n<td>Values vs. Aptitude<\/td>\n<td>Values = what matters to you; Aptitude = potential to learn an ability.<\/td>\n<\/tr>\n<tr class=\"odd\">\n<td>Career ladder vs. Career lattice<\/td>\n<td>Ladder = upward advancement; Lattice = sideways and upward moves.<\/td>\n<\/tr>\n<tr class=\"even\">\n<td>Hazard vs. Risk<\/td>\n<td>Hazard = potential source of harm; Risk = likelihood and severity of harm.<\/td>\n<\/tr>\n<tr class=\"odd\">\n<td>Efficiency vs. Effectiveness<\/td>\n<td>Efficiency = fewer resources used; Effectiveness = intended result achieved.<\/td>\n<\/tr>\n<tr class=\"even\">\n<td>Prioritization vs. Resource allocation<\/td>\n<td>Prioritization = rank tasks; Allocation = assign resources to tasks.<\/td>\n<\/tr>\n<tr class=\"odd\">\n<td>Confidentiality vs. Information verification<\/td>\n<td>Confidentiality = check authority and permitted purpose; Verification = consult primary records and official sources.<\/td>\n<\/tr>\n<tr class=\"even\">\n<td>Work-life balance vs. Leisure<\/td>\n<td>Work-life balance manages work/study, rest, leisure, and personal needs; leisure is voluntary recreation.<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"}, {"t": "IMPORTANT FORMULAS AND NUMBERS", "h": "<ul>\n<li>Amount left after work expenses = Pay − Work expenses.<\/li>\n<li>Sequential completion time = Add the durations of each dependent task.<\/li>\n<li>Percentage decrease = (Decrease ÷ Original amount) × 100%. Example: (8 − 2) ÷ 8 × 100% = 75%.<\/li>\n<li>Job comparison example: Job X leaves ₱15,000; Job Y leaves ₱16,000; Job Y leaves ₱1,000 more before separately comparing benefits and security.<\/li>\n<li>Activity example: 40 → 65 → 80 → 110 minutes; total increase = 110 − 40 = 70 minutes.<\/li>\n<\/ul>"}, {"t": "FINAL STUDY REMINDERS", "h": "<ul>\n<li>Know the definitions and be able to distinguish similar terms.<\/li>\n<li>Practice applying concepts to realistic school, career, and workplace situations.<\/li>\n<li>When interpreting data, describe only what the evidence supports. A recorded change does not automatically prove its cause or an unrelated outcome.<\/li>\n<li>For career decisions, compare several factors rather than relying on salary, popularity, or a single promise.<\/li>\n<li>For safety and wellness, follow approved procedures and consider individual needs, recovery, and responsibilities.<\/li>\n<\/ul>"}]}</script>
 <div id="term2app" hidden>
 <header>
   <button class="brand" data-act="go" data-v="home"> Term 2 <span>Science Mock Test</span></button>
@@ -372,11 +390,14 @@ WEEKS.push("Career Exploration","Employment & Growth","Rights, Safety & Ergonomi
 /* Finite Mathematics Regular: topics 401-409 live after a fourth gap; Prem will use 501+ */
 while(WEEKS.length<400)WEEKS.push("");
 WEEKS.push("Solving Systems with Matrices: RREF","Matrix Inverses and Classifying Systems","Determinant of a 2×2 Matrix","Determinant of a 3×3 Matrix","Matrix Invertibility","Cramer's Rule","Intro to Linear Programming","The Simplex Method","Formula Sheet");
+/* Arranged LCS quiz (built from the Arranged Reviewer docx): topics 601-609 */
+while(WEEKS.length<600)WEEKS.push("");
+WEEKS.push("Career Exploration","Employment & Growth","Rights, Safety & Ergonomics","Professional Conduct","Workplace Communication","Resource Management","Wellness & Work-Life Balance","Career Action Plan (CAP)","Key Distinctions, Formulas & Numbers");
 const MKG=[["Karaniwang tanong", "Akademikong tanong"], ["Ano", "Bakit", "Paano", "Alin"], ["Mababang antas", "Mas mataas na antas"], ["Iminumungkahi na", "Maaaring", "Makatutulong kung", "Mainam na", "Mas magiging epektibo kung"], ["Bar graph", "Pie graph", "Line graph", "Flow chart", "Talahanayan", "Infographic", "Venn diagram", "Organizational chart"], ["Numerikal na datos", "Biswal na datos", "Tekstwal na datos"], ["Malinaw na pamagat", "Wastong datos", "Maayos na organisasyon", "Nababasang teksto", "Angkop na kulay", "Angkop na simbolo o larawan"], ["Pumili ng paksa", "Tukuyin ang layunin", "Mangolekta ng datos", "Pumili ng biswal", "Ayusin ang disenyo", "Suriin ang katumpakan", "Ipaliwanag ang output"], ["Replektibong sanaysay", "Posisyong papel", "Kritisismo"], ["Mapagmuni", "Personal", "Makabuluhan", "Organisado"], ["Tiyak na paksa", "Malinaw na posisyon", "Mapanghikayat", "Angkop na tono"], ["Awdyens", "Layon", "Konteksto"], ["Pagbabalangkas", "Rebisyon", "Pagwawasto", "Pagsulat ng burador"], ["Nilalaman", "Organisasyon", "Wika", "Paraan ng paglalahad", "Kalakasan at kahinaan", "Kabuuang bisa"], ["Panimula", "Katawan", "Kongklusyon", "Buod o paglalarawan", "Pagsusuri at pagtataya"], ["Kaligiran ng saliksik", "Layunin ng saliksik", "Pamamaraan ng pangangalap ng datos"], ["Resulta", "Interpretasyon"], ["Kongklusyon", "Rekomendasyon"], ["Malinaw", "Organisado", "Tumpak", "Obhetibo", "Kaugnay", "Maikli ngunit makabuluhan"]];
 const PKG=[["Peninsulares", "Insulares", "Mestizo", "Principalia", "Ilustrado"], ["Tributo", "Polo y servicio", "Bandala", "Monopolyo sa basi", "Galleon Trade"], ["Pag-aalsa sa Cavite", "Pag-aalsa sa Pangasinan", "Pag-aalsa sa Basi"], ["Kilusang Propaganda", "Katipunan"], ["Tejeros Convention", "Kasunduan sa Biak-na-Bato"], ["Political dynasty", "Oligarkiya", "Patron-client relationship", "Personalismo", "Local elitism"], ["Panlipunan", "Pampulitika", "Pang-ekonomiya", "Pangkultura"], ["Espanyol", "Amerikano", "Hapones", "Martial Law"], ["Hukbalahap", "Hunters-ROTC Guerrillas", "Mga Igorot sa Cordillera"], ["Puppet government", "Mickey Mouse money", "Comfort women"], ["Konstitusyon ng Malolos", "Konstitusyon ng Komonwelt", "Konstitusyon ng Ikalawang Republika"], ["Andres Bonifacio", "Emilio Aguinaldo", "Antonio Luna", "Reynaldo Ileto"], ["Concepcion Felix", "Pura Villanueva Kalaw"], ["Kontrol sa media", "Paglabag sa karapatang pantao", "Magkakaibang alaala", "Demokratikong pagbabantay"]];
 const LCG=[["Interest", "Skill", "Values", "Aptitude", "Competencies", "Career planning", "Pathway requirements", "Scholarship checklist", "Actual expenses"], ["Project-based", "Part-time", "Self-employment", "Continuing role", "Compressed workweek", "Probationary work", "Remote work", "Flexible scheduling"], ["Fair compensation", "Non-discrimination", "Rest entitlement", "Ergonomics", "Near miss", "Approved evacuation procedures", "Safety responsibilities"], ["Punctuality", "Attendance and reliability", "Workplace etiquette", "Grooming", "Accountability", "Professional competence", "Respectful disagreement"], ["Private meeting", "Professional message", "Written messages", "Confidentiality", "Information verification", "Digital responsibility", "Public criticism"], ["Prioritization", "Resource allocation", "Optimization", "Stewardship", "Task dependency", "Efficiency", "Effectiveness"], ["Work-life balance", "Sustainable program", "Rising trend", "Leisure", "Gradual increase"], ["Career lattice", "Contingency planning", "SMART goals", "Review and revise", "CAP", "Who I am", "Who shapes my journey", "Environmental factors"]];
 const FMG=[["Row swap", "Row multiplication", "Row addition"], ["Independent (consistent)", "Dependent consistent (redundant data)", "Inconsistent (contradictory data)"], ["Exactly one solution", "Infinitely many solutions", "No solution"], ["Sarrus' Rule", "Cofactor expansion"], ["Decision variables", "Objective function", "Constraints", "Non-negativity"], ["Minor", "Cofactor"], ["Entering variable", "Leaving variable", "Pivot", "Slack variable"], ["D", "Dx", "Dy", "Dz"], ["At most", "At least", "Exactly"], ["Positive determinant", "Negative determinant", "Zero determinant"], ["Proportional rows", "Zero row", "Identical rows", "Independent rows"], ["Singular", "Non-singular"], ["Downward diagonals", "Upward diagonals"], ["Maximization", "Minimization"]];
-function GR(w){return w>=500?"fp":w>=400?"fm":w>=300?"lc":w>=200?"pk":w>=100?"mk":w>9?"sp":"reg"}
+function GR(w){return w>=600?"lc":w>=500?"fp":w>=400?"fm":w>=300?"lc":w>=200?"pk":w>=100?"mk":w>9?"sp":"reg"}
 const RAW={
 1:`T Physical change :: Change in size, shape, or state without forming a new substance
 T Chemical change :: Change in which one or more new substances form (new chemical composition)
@@ -2484,7 +2505,288 @@ S A student recalls that swapping rows flips the sign and a diagonal matrix give
 T Graphical method rule :: Evaluate the objective at each corner point of the feasible region; largest value for a maximum, smallest for a minimum
 F What does the sheet say about the graphical method? :: Evaluate the objective at each corner point of the feasible region
 F What does the sheet say about the simplex Z-row? :: It holds the negatives of the objective coefficients
-S A student evaluates the objective at each corner point of the feasible region. Which formula-sheet topic is this? :: Graphical method rule`
+S A student evaluates the objective at each corner point of the feasible region. Which formula-sheet topic is this? :: Graphical method rule`,
+601:`T Career planning :: Continuing process of matching personal strengths, interests, values and opportunities with future goals
+T Interest~Interests :: Something you enjoy
+T Skill~Skills :: An ability you can perform
+T Aptitude :: Potential for learning a particular ability
+T Values~Value :: What matters to you, such as stability, service or independence
+T Pathway requirements :: Admission rules, courses, certificates and access to training
+T Career ladder :: A career path that emphasizes upward advancement
+T Career lattice :: A career path that allows sideways and upward career moves
+T Portfolio :: A collection of work samples that demonstrates abilities
+T Informational interview :: A conversation with someone who performs a job to learn about that work
+T Skills inventory :: A list of current abilities and areas for improvement
+T Decision matrix :: A simple tool for comparing two possible careers
+F Should you explore only interests or only skills? :: No, explore both~No
+F Which expenses should be compared with expected benefits? :: Transportation, equipment and tuition~Transport, equipment and tuition
+F What should career suitability be judged through? :: Competencies~Competency
+F What should be avoided when judging career suitability? :: Gender stereotypes
+F Which factors should be considered together in a career choice? :: Personal values, family advice, course accessibility and long-term goals
+F What should you check before accepting a scholarship? :: What it covers, remaining fees, travel, equipment, eligibility and expected career benefits
+F What does an interest describe? :: Something you enjoy
+F What does a skill describe? :: An ability you can perform
+F What does aptitude refer to? :: Potential for learning a particular ability
+F Which career can a learner who enjoys helping others and is skilled in computer editing explore? :: Educational media
+F Which career path emphasizes upward advancement, a ladder or a lattice? :: Career ladder~Ladder
+F Which career path allows sideways and upward moves? :: Career lattice~Lattice
+F What is a portfolio? :: A collection of work samples that demonstrates abilities
+F What is an informational interview? :: A conversation with someone who performs a job to learn about that work
+F What is a skills inventory? :: A list of current abilities and areas for improvement
+F Which simple tool compares two possible careers? :: Decision matrix
+S A learner enjoys helping others. What is this called? :: Interest~Interests
+S A learner can perform computer editing. What is this called? :: Skill~Skills
+S A learner has the potential to learn a particular ability. What is this called? :: Aptitude
+S A learner values stability, service and independence. What are these called? :: Values~Value
+S A learner who enjoys helping others and is skilled in computer editing wants a fitting career. Which can be explored? :: Educational media
+S A student keeps samples of their own work to show what they can do. What is this called? :: Portfolio
+S A student talks with a worker to learn about that job. What is this called? :: Informational interview
+S A student lists current abilities and areas to improve. What is this called? :: Skills inventory
+S A student compares two possible careers using a simple tool. What is the tool? :: Decision matrix
+S A career path allows both sideways and upward moves. What is it called? :: Career lattice~Lattice
+S A career path focuses only on moving upward. What is it called? :: Career ladder~Ladder
+S Someone says a career is only for one gender. What should suitability be judged by instead? :: Competencies~Competency`,
+602:`T Project-based :: Work tied to a defined assignment
+T Part-time :: Fewer working hours than a comparable full-time role
+T Self-employment :: Managing clients, tools, expenses and variable earnings
+T Continuing role :: Ongoing work in which promotion is not automatic
+T Compressed workweek :: Fewer, longer workdays
+T Probationary work :: Work that involves assessment of suitability for a role
+T Remote work :: Work that describes location, not employment status
+T Flexible scheduling :: An arrangement that changes when work is performed
+T Career mentoring :: Guidance from an experienced person
+T Transfer of learning :: Applying acquired knowledge or skills to actual tasks; a certificate alone does not demonstrate application
+T Career advancement :: Promotion that depends on verified qualifications, performance, available positions and organizational criteria
+F Is promotion automatic in a continuing role? :: No
+F Does remote work describe work location or employment status? :: Work location~Location
+F What does flexible scheduling change? :: When work is performed
+F What does probationary work involve? :: Assessment of suitability for a role
+F What is a compressed workweek? :: Fewer, longer workdays
+F Does a certificate alone demonstrate application of learning? :: No
+F When is training useful? :: When improved performance can be observed
+F What does promotion depend on? :: Verified qualifications, performance, available positions and organizational criteria
+F What is the formula for the amount left after listed work costs? :: Pay minus work expenses~Pay − Work expenses
+F A job pays ₱18,000 with ₱3,000 in work expenses. How much is left? :: ₱15,000~15,000~15000
+F Job X pays ₱20,000 with ₱5,000 in work costs. How much does it leave? :: ₱15,000~15,000~15000
+F Job Y pays ₱18,000 with ₱2,000 in work costs. How much does it leave? :: ₱16,000~16,000~16000
+F How much more does Job Y leave than Job X? :: ₱1,000~1,000~1000
+F How should benefits and job security be compared? :: Separately
+F Does a higher salary or a training offer alone make a job the best choice? :: No
+F What should a job decision compare? :: Take-home resources, travel time, equipment costs, schedule compatibility and opportunities for learning
+S A worker is hired only for a defined assignment. What type of work is this? :: Project-based
+S A worker has fewer hours than a comparable full-time role. What type of work is this? :: Part-time
+S A worker manages clients, tools, expenses and variable earnings. What type of work is this? :: Self-employment
+S A worker has ongoing work but promotion is not automatic. What is this? :: Continuing role
+S A worker has fewer but longer workdays. What arrangement is this? :: Compressed workweek
+S An employer assesses whether a worker suits a role. What type of work is this? :: Probationary work
+S An experienced person guides a learner in their career. What is this called? :: Career mentoring
+S A learner uses new skills on actual tasks. What is this called? :: Transfer of learning
+S Job X leaves ₱15,000 and Job Y leaves ₱16,000. Which leaves more? :: Job Y~Y
+S A worker earns ₱18,000 and spends ₱3,000 on work costs. What is left? :: ₱15,000~15,000~15000`,
+603:`T Fair compensation :: Comparing pay records with agreed terms and requesting clarification about discrepancies
+T Non-discrimination :: Assessing people fairly using relevant qualifications
+T Rest entitlement :: Reasonable rest that supports health and sustainable productivity
+T Ergonomics :: Adapting work to human needs through suitable workstation design, posture and reduced repetitive strain
+T Near miss :: An event that could have caused harm but did not
+T Hazard :: A potential source of harm
+T Risk :: Considers the likelihood and severity of harm
+T PPE :: Personal protective equipment; use it as instructed alongside other safety controls
+T Handover note :: A record of unfinished tasks for the next worker
+T Assertive response :: States a concern clearly without attacking others
+T Workplace checklist :: A tool that helps prevent forgotten duties
+F Does ergonomics replace other safety measures? :: No
+F Do zero reports prove zero risk? :: No
+F Should reporting continue even when incident counts decline? :: Yes
+F What may a decline in near-miss reports reflect? :: Improved safety or incomplete reporting
+F What should be done before concluding why near-miss reports declined? :: Investigate
+F What should be used to evaluate applicants instead of gender, hometown or popularity? :: Relevant competencies~Competencies
+F How should a pay discrepancy be discussed? :: Privately, using the contract, payslip and attendance records~Privately
+F What should you verify during a typhoon instead of following rumors? :: Official instructions~The official instructions
+F Who should be followed during emergencies along with approved evacuation procedures? :: The designated safety lead~Safety lead
+F Which three duties are safety responsibilities? :: Report unsafe conditions, follow established procedures and use required protective equipment
+F Where should the screen be kept? :: Near eye level
+F What should be supported for good posture? :: Lower back
+F How should wrists be kept? :: Neutral
+F Where should frequently used tools be placed? :: Within reach
+F What should be alternated to reduce strain? :: Repetitive tasks
+F What is a hazard? :: A potential source of harm
+F What does risk consider? :: The likelihood and severity of harm
+F What does PPE stand for? :: Personal protective equipment
+F What does a handover note record? :: Unfinished tasks for the next worker
+F What does an assertive response do? :: States a concern clearly without attacking others
+F What does a workplace checklist help prevent? :: Forgotten duties
+S A worker compares the payslip with agreed terms and asks about a mismatch. What principle is this? :: Fair compensation
+S Applicants are assessed only on relevant qualifications. What principle is this? :: Non-discrimination
+S A worker gets reasonable rest that supports health and productivity. What is this called? :: Rest entitlement
+S A workstation is adjusted for posture and less repetitive strain. What is this called? :: Ergonomics
+S An event could have caused harm but did not. What is it called? :: Near miss
+S Near-miss reports dropped and the cause is unknown. What should be done? :: Investigate
+S A wet floor could cause someone to slip. What is the wet floor called? :: Hazard
+S A worker considers how likely and how serious the harm from the wet floor could be. What is this called? :: Risk
+S A worker wears gloves and a helmet as instructed. What is this equipment called? :: PPE~Personal protective equipment
+S A worker leaves notes on unfinished tasks for the next shift. What is this note called? :: Handover note
+S A worker states a concern clearly without attacking anyone. What response is this? :: Assertive response
+S A team uses a list so no duty is forgotten. What is this called? :: Workplace checklist`,
+604:`T Punctuality :: Arriving on time and ready to work
+T Attendance and reliability :: Reporting absences, confirming duties, meeting deadlines and completing agreed tasks
+T Workplace etiquette :: Manners, shared-space behavior and respectful communication
+T Grooming :: Dressing appropriately for the task, including protective clothing and secured hair when required
+T Accountability :: Accepting responsibility for actions and correcting mistakes
+T Professional competence :: Combines technical skills, dependable attendance, task quality, respectful behavior and willingness to improve
+F What should you plan around to be punctual? :: Travel delays
+F Whom should you notify promptly about delays? :: Supervisors~Supervisor
+F Does completing work excuse habitual lateness? :: No
+F Who can be burdened by unreported absences? :: Coworkers
+F Does one unreported absence alone prove incompetence? :: No
+F What should you challenge in a disagreement, ideas or people? :: Ideas
+F What should you do actively while others speak? :: Listen
+F What should you do if a deadline may be missed? :: Notify the supervisor, explain the problem and agree on a realistic next step
+F What are the steps of respectful disagreement? :: Listen, acknowledge the other view, present evidence and propose a solution
+F Does respect require agreeing with the majority? :: No
+F What does professional competence combine? :: Technical skills, dependable attendance, task quality, respectful behavior and willingness to improve
+S A worker arrives on time and ready to work. What is this called? :: Punctuality
+S A worker reports absences, confirms duties and meets deadlines. What is this called? :: Attendance and reliability
+S A worker follows manners and speaks respectfully in a shared space. What is this called? :: Workplace etiquette
+S A worker wears protective clothing and secures long hair for a task. What is this called? :: Grooming
+S A worker admits a mistake and corrects it. What is this called? :: Accountability
+S A worker may miss a deadline. What should they do first? :: Notify the supervisor~Notify the supervisor and explain the problem
+S A worker disagrees with the majority respectfully using evidence. Is this acceptable? :: Yes
+S A worker is always late but finishes all tasks. Does finishing work excuse the lateness? :: No`,
+605:`T Confidentiality :: Verifying authority and permitted purpose before sharing personal information
+T Information verification :: Consulting primary records and official sources rather than forwarding unverified claims
+T Digital responsibility :: Checking the recipient's authorization and intended use before sharing confidential records
+T Active listening :: A communication skill that supports clear communication together with constructive feedback
+F Which channel suits sensitive concerns? :: A private meeting~Private meeting~Private conversation
+F Which channel suits routine requests? :: A professional message~Written message
+F What should a professional message include? :: A clear request, deadline and courteous tone
+F What should be avoided in a professional message? :: Threats, vague instructions and public criticism
+F What should be checked before sharing personal information? :: Authority and permitted purpose
+F What should be consulted instead of forwarding viral claims? :: Primary records and official sources
+F What should be checked before sharing confidential records? :: The recipient's authorization and intended use
+F What should you do if a claim about public funds appears online? :: Consult the original official record before forwarding it
+F What should you do after a conversation to confirm understanding? :: Confirm understanding and record agreed next steps
+F What do written messages suit? :: Routine instructions and deadlines
+S A worker wants to share a coworker's personal information. What should be verified first? :: Authority and permitted purpose
+S A viral post claims something about public funds. What should be done first? :: Consult the original official record
+S A worker is about to send confidential records. What should be checked? :: The recipient's authorization and intended use
+S A supervisor needs to raise a sensitive concern with a worker. Which channel is best? :: A private meeting~Private meeting
+S A worker asks a coworker for a report by 3 p.m. politely. What does the message include? :: A clear request, deadline and courteous tone`,
+606:`T Prioritization :: Ranking tasks by urgency and importance
+T Resource allocation :: Assigning people, time, money or materials to tasks
+T Optimization :: Reducing waste while maintaining quality
+T Stewardship :: Responsibly tracking, protecting and maintaining shared resources
+T Task dependency :: An activity that must wait for a prerequisite
+T Efficiency :: Using fewer resources for a result
+T Effectiveness :: Achieving the intended result
+T Delegation :: Assigning responsibility for a task while retaining appropriate oversight
+T Inventory :: A record of item quantities, condition and location
+T Contingency buffer :: Extra time or materials reserved for unexpected delays
+T Urgent-important matrix :: Separates immediate priorities from tasks that can be scheduled, delegated or removed
+F Is cutting costs optimization if quality or safety suffers? :: No
+F What is the example order of a task dependency? :: check supplies → assemble materials → pack → inspect
+F Should a dependent task start before its prerequisite is done? :: No
+F How do you estimate total time for sequential tasks? :: Add the durations
+F What is 15 + 40 + 20 + 10 minutes? :: 85 minutes~85
+F If reports fall from 8 to 2, how many reports is the decrease? :: 6 reports~6
+F If reports fall from 8 to 2, what is the percentage decrease? :: 75%~75
+F Does a drop in recorded reports necessarily show a true change in hazards? :: No
+F What should you check when reading data? :: Labels, units, dates and trends
+F Can a graph of exercise minutes alone show a change in exam scores? :: No
+F What should be used to verify quality before releasing finished work? :: A checklist
+F What does delegation retain? :: Appropriate oversight
+F What does an inventory record? :: Item quantities, condition and location
+F What does a contingency buffer reserve? :: Extra time or materials for unexpected delays
+S For a school event, safety supplies are ranked first. What is this called? :: Prioritization
+S Staff are assigned to stations at a school event. What is this called? :: Resource allocation
+S Suitable materials are reused without lowering quality. What is this called? :: Optimization
+S Equipment is recorded and maintained. What is this called? :: Stewardship
+S Packing cannot start until supplies are checked. What is this called? :: Task dependency
+S A team finishes using fewer resources. What is this? :: Efficiency
+S A team achieves the intended result. What is this? :: Effectiveness
+S A leader assigns a task but keeps appropriate oversight. What is this called? :: Delegation
+S A team keeps extra time for unexpected delays. What is this called? :: Contingency buffer
+S Tasks take 15, 40, 20 and 10 minutes in order. What is the total time? :: 85 minutes~85`,
+607:`T Work-life balance :: Managing work or study, rest, leisure and personal needs
+T Leisure :: Voluntary recreation, not an additional work obligation
+T FITT principle :: Frequency, Intensity, Time and Type, which guide activity planning
+F Which activities can support well-being without sacrificing sleep or responsibilities? :: Brief walks, gentle stretching, recreational cycling and dance
+F What does a sustainable program adapt gradually? :: Intensity
+F What should a sustainable program offer when appropriate? :: Seated alternatives
+F What should you reassess if fatigue increases? :: Intensity, recovery and obligations
+F What should you track to evaluate progress? :: Activity duration, fatigue and task completion
+F Do increasing activity minutes prove better grades? :: No
+F Weekly movement is 40, 65, 80 and 110 minutes. What is the total increase? :: 70 minutes~70
+F Is gradual increase or sudden intensive exercise preferable? :: Gradual increase
+F What should you monitor to keep balance? :: Fatigue, sleep and completed responsibilities
+F What does FITT stand for? :: Frequency, Intensity, Time and Type
+F What should be included in a routine along with enjoyable activities? :: Recovery periods
+S A student walks briefly each day without losing sleep. What is being maintained? :: Work-life balance
+S A student voluntarily plays for fun after class. What is this called? :: Leisure
+S A student feels more tired after raising exercise intensity. What should be done? :: Reassess intensity, recovery and obligations
+S A student plans activity by frequency, intensity, time and type. What is this principle? :: FITT principle~FITT
+S Movement totals rose from 40 to 110 minutes. Does this prove improved grades? :: No`,
+608:`T Career Action Plan (CAP) :: A flexible roadmap linking goals, actions, resources and review points
+T Who I am :: CAP part identifying strengths, values and interests
+T Who shapes my journey :: CAP part including family, teachers and mentors as social influences
+T Environmental factors :: Labor demand, technology and access to training
+T SMART goals :: Specific, Measurable, Achievable, Relevant and Time-bound
+T Career lattice :: Movement across related roles using transferable skills
+T Contingency planning :: Preparing a feasible alternative pathway
+T SWOT analysis :: Strengths, Weaknesses, Opportunities and Threats; helps assess career choices
+T Progress journal :: Records completed actions, barriers and next steps so plans can be adjusted
+T Transferable skill :: A skill, such as communication or problem-solving, that is useful across different jobs
+T Personal learning plan :: Identifies skills to develop and evidence of progress
+F What does SMART stand for? :: Specific, Measurable, Achievable, Relevant and Time-bound
+F Which CAP part covers strengths, values and interests? :: Who I am
+F Which CAP part covers family, teachers and mentors? :: Who shapes my journey
+F Which factors include labor demand, technology and access to training? :: Environmental factors
+F What are the steps of creating a CAP in order? :: Identify goal → list resources → set tasks and review date → identify support persons → protect rest and exercise → measure progress and update
+F What is an example SMART goal? :: Finish three practice layouts and obtain feedback within six weeks
+F What should you do if software is unavailable? :: Explore school facilities, free alternatives or another feasible training route
+F What does a CAP review checklist include? :: Goal, required training, budget, available support, measurable output and review date
+F Is a popular course or viral testimonial enough evidence of employment? :: No
+F What should be used to verify employment claims? :: Official providers and labor-market information
+F What should you do when barriers arise in a CAP? :: Measure progress, seek feedback and update the plan
+F What does SWOT stand for? :: Strengths, Weaknesses, Opportunities and Threats
+F What does a progress journal record? :: Completed actions, barriers and next steps
+F Give an example of a transferable skill. :: Communication or problem-solving
+F What does a personal learning plan identify? :: Skills to develop and evidence of progress
+S A student creates a flexible roadmap linking goals, actions, resources and review points. What is this? :: Career Action Plan~CAP
+S A student wants to finish three practice layouts and get feedback within six weeks. What kind of goal is this? :: SMART goal~SMART
+S A learner cannot use the software needed. What should they do? :: Explore school facilities, free alternatives or another feasible training route
+S A learner prepares a feasible backup pathway. What is this called? :: Contingency planning
+S A student analyzes strengths, weaknesses, opportunities and threats. What tool is this? :: SWOT analysis~SWOT
+S A student writes down completed actions, barriers and next steps. What is this? :: Progress journal
+S A student uses communication skills across different jobs. What type of skill is this? :: Transferable skill
+S An ad promises a guaranteed job after a course. Is that enough evidence? :: No`,
+609:`T Interest vs. Skill :: Interest is what you enjoy; skill is what you can do
+T Values vs. Aptitude :: Values are what matters to you; aptitude is potential to learn an ability
+T Career ladder vs. Career lattice :: Ladder is upward advancement; lattice is sideways and upward moves
+T Hazard vs. Risk :: Hazard is a potential source of harm; risk is the likelihood and severity of harm
+T Efficiency vs. Effectiveness :: Efficiency is using fewer resources; effectiveness is achieving the intended result
+T Prioritization vs. Resource allocation :: Prioritization ranks tasks; allocation assigns resources to tasks
+T Confidentiality vs. Information verification :: Confidentiality checks authority and permitted purpose; verification consults primary records and official sources
+T Work-life balance vs. Leisure :: Work-life balance manages work or study, rest, leisure and personal needs; leisure is voluntary recreation
+F What is the formula for the amount left after work expenses? :: Pay minus work expenses~Pay − Work expenses
+F What is the formula for sequential completion time? :: Add the durations of each dependent task
+F What is the formula for percentage decrease? :: (Decrease ÷ Original amount) × 100%~Decrease divided by original amount times 100
+F What is the percentage decrease from 8 to 2? :: 75%~75
+F How much does Job X leave? :: ₱15,000~15,000~15000
+F How much does Job Y leave? :: ₱16,000~16,000~16000
+F How much more does Job Y leave than Job X? :: ₱1,000~1,000~1000
+F What is the total increase from 40 to 65 to 80 to 110 minutes? :: 70 minutes~70
+F What is the total time of 15, 40, 20 and 10 minutes? :: 85 minutes~85
+F Which is what you enjoy, interest or skill? :: Interest
+F Which is a potential source of harm, hazard or risk? :: Hazard
+F Which uses fewer resources, efficiency or effectiveness? :: Efficiency
+F Which ranks tasks, prioritization or resource allocation? :: Prioritization
+F Which is voluntary recreation, leisure or work-life balance? :: Leisure
+S A student asks which one is what you can do, interest or skill. What is the answer? :: Skill
+S A student asks which one considers likelihood and severity, hazard or risk. What is the answer? :: Risk
+S A student asks which one achieves the intended result, efficiency or effectiveness. What is the answer? :: Effectiveness
+S A student asks which one assigns resources to tasks, prioritization or allocation. What is the answer? :: Resource allocation~Allocation
+S A student asks which one checks authority and permitted purpose, confidentiality or verification. What is the answer? :: Confidentiality
+S Reports fell from 8 to 2. What is the percentage decrease? :: 75%~75`
 };
 
 /* ============ helpers ============ */
@@ -2776,7 +3078,7 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,v=b.dataset.v;
   if(a==='back'){goBack();return}
   if(a==='read'){go('read',{w:+v});return}
-  if(a==='overall'){const w=TERM==='fp'?599:TERM==='fm'?499:TERM==='lc'?399:TERM==='pk'?299:TERM==='mk'?199:TERM==='sp'?99:-1;if(!/^\d+$/.test(String(CFG.count))&&CFG.count!=='all'||['10','20'].includes(String(CFG.count)))CFG.count='60';CFG.rand=true;go('setup',{w,e:false});return}
+  if(a==='overall'){const w=TERM==='fp'?599:TERM==='fm'?499:TERM==='lc'?(QM==='a'?699:399):TERM==='pk'?299:TERM==='mk'?199:TERM==='sp'?99:-1;if(!/^\d+$/.test(String(CFG.count))&&CFG.count!=='all'||['10','20'].includes(String(CFG.count)))CFG.count='60';CFG.rand=true;go('setup',{w,e:false});return}
   if(a==='term'){TERM=v;LS.set('term',v);go('quiz');return}
   if(V.name==='play'&&(a==='go'||a==='week')&&!confirm('Leave this test? Your progress in this test will be lost.'))return;
   switch(a){
@@ -2807,7 +3109,7 @@ document.addEventListener('click',e=>{
       if(FL.list.length>1){FL.i=(FL.i+1)%FL.list.length}FL.f=false;render();break}
     case'terms':go('terms',{w:+v,q:''});break;
     case'clearw':{if(!confirm(`Clear all saved mistakes for ${WL(v)}?`))break;const E=errs();for(const k in E)if(E[k].w==+v)delete E[k];LS.set('errs',E);render();break}
-    case'resetall':if(confirm('Reset all mistakes, scores, and settings for this subject on this device?')){const mine=w=>TERM==='fp'?w>=500:TERM==='fm'?(w>=400&&w<500):TERM==='lc'?(w>=300&&w<400):TERM==='pk'?(w>=200&&w<300):TERM==='mk'?(w>=100&&w<200):w<100,E=errs(),Sc=scores(),Rr=rread();for(const k in E)if(mine(+E[k].w))delete E[k];for(const k in Sc)if(mine(+k))delete Sc[k];for(const k in Rr)if(mine(+k))delete Rr[k];LS.set('errs',E);LS.set('scores',Sc);LS.set('rread',Rr);LS.set('cfg',{});CFG={fmt:'mc',fb:'now',diff:'medium',type:'mix',rand:true,count:'all'};render()}break;
+    case'resetall':if(confirm('Reset all mistakes, scores, and settings for this subject on this device?')){const mine=w=>TERM==='fp'?(w>=500&&w<600):TERM==='fm'?(w>=400&&w<500):TERM==='lc'?((w>=300&&w<400)||w>=600):TERM==='pk'?(w>=200&&w<300):TERM==='mk'?(w>=100&&w<200):w<100,E=errs(),Sc=scores(),Rr=rread();for(const k in E)if(mine(+E[k].w))delete E[k];for(const k in Sc)if(mine(+k))delete Sc[k];for(const k in Rr)if(mine(+k))delete Rr[k];LS.set('errs',E);LS.set('scores',Sc);LS.set('rread',Rr);LS.set('cfg',{});CFG={fmt:'mc',fb:'now',diff:'medium',type:'mix',rand:true,count:'all'};render()}break;
   }
 });
 document.addEventListener('input',e=>{
@@ -2902,8 +3204,8 @@ function vSetup(){
 let TERM=LS.get('term','reg');
 function WL(w){return w>9?'Topic '+(w-9):'Week '+w}
 function inT(w){return !!DB[w]&&!OV(w)&&GR(w)===(TERM==='sp'?'sp':TERM==='mk'?'mk':TERM==='pk'?'pk':TERM==='lc'?'lc':TERM==='fm'?'fm':TERM==='fp'?'fp':'reg')}
-function TN(){return TERM==='fm'?'Finite Math · Regular':TERM==='fp'?'Finite Math · Prem':TERM==='lc'?'LCS · Term 2':TERM==='pk'?'PKLP · Term 2':TERM==='mk'?'Mab Kom · Term 2':TERM==='sp'?'Special Term':'Regular Term'}
-function termbar(){if(TERM==='mk'||TERM==='pk'||TERM==='lc'||TERM==='fm'||TERM==='fp')return'';return`<div class="terms"><button class="${TERM==='reg'?'on':''}" data-act="term" data-v="reg">Regular Term<small>Reviewer 1 · Weeks 1–9</small></button><button class="${TERM==='sp'?'on':''}" data-act="term" data-v="sp">Special Term<small>Reviewer 2 · 12 topics</small></button></div>`}
+function TN(){return TERM==='fm'?'Finite Math · Regular':TERM==='fp'?'Finite Math · Prem':TERM==='lc'?(QM==='a'?'LCS · Arranged Reviewer Quiz':'LCS · Term 2'):TERM==='pk'?'PKLP · Term 2':TERM==='mk'?'Mab Kom · Term 2':TERM==='sp'?'Special Term':'Regular Term'}
+function termbar(){if(TERM==='lc')return qmbar();if(TERM==='mk'||TERM==='pk'||TERM==='lc'||TERM==='fm'||TERM==='fp')return'';return`<div class="terms"><button class="${TERM==='reg'?'on':''}" data-act="term" data-v="reg">Regular Term<small>Reviewer 1 · Weeks 1–9</small></button><button class="${TERM==='sp'?'on':''}" data-act="term" data-v="sp">Special Term<small>Reviewer 2 · 12 topics</small></button></div>`}
 function vQuiz(){
   const sc=scores(),sp=TERM!=='reg';
   return`<h1>${TN()}</h1><p class="sub">Choose a ${sp?'topic':'week'} to open its mock test options.</p><div class="grid">`+
@@ -2926,9 +3228,9 @@ function seqQ(ref,cfg,r,it){
   return{ref,label:'Missing step',text:it.x.replace(/\?$/,'')+'? Which step is missing?',sub:st.map((x,i)=>i===k?'_____':x).join(' → '),ans,alts:[ans],choices:ch,user:null,res:null,done:false,exp:'Full order: '+fa(it.y)}}
 
 /* ============ v4: overall test + new home ============ */
-function OV(w){return w==-1||w==99||w==199||w==299||w==399||w==499||w==599}
-function WL(w){return OV(w)?'Overall':w>=500?'Topic '+(w-500):w>=400?'Topic '+(w-400):w>=300?'Topic '+(w-300):w>=200?'Topic '+(w-200):w>=100?'Topic '+(w-100):w>9?'Topic '+(w-9):'Week '+w}
-(function(){[[-1,w=>w<=9],[99,w=>w>9&&w<100],[199,w=>w>=100&&w<200],[299,w=>w>=200&&w<300],[399,w=>w>=300&&w<400],[499,w=>w>=400&&w<500],[599,w=>w>=500&&w<600]].forEach(([k,f])=>{const a=[];for(const w in DB)if(f(+w))DB[w].forEach((it,i)=>a.push({...it,_w:+w,_i:i}));Object.defineProperty(DB,k,{value:a,enumerable:false,writable:true,configurable:true})})})();
+function OV(w){return w==-1||w==99||w==199||w==299||w==399||w==499||w==599||w==699}
+function WL(w){return OV(w)?'Overall':w>=600?'Topic '+(w-600):w>=500?'Topic '+(w-500):w>=400?'Topic '+(w-400):w>=300?'Topic '+(w-300):w>=200?'Topic '+(w-200):w>=100?'Topic '+(w-100):w>9?'Topic '+(w-9):'Week '+w}
+(function(){[[-1,w=>w<=9],[99,w=>w>9&&w<100],[199,w=>w>=100&&w<200],[299,w=>w>=200&&w<300],[399,w=>w>=300&&w<400],[499,w=>w>=400&&w<500],[599,w=>w>=500&&w<600],[699,w=>w>=600&&w<700]].forEach(([k,f])=>{const a=[];for(const w in DB)if(f(+w))DB[w].forEach((it,i)=>a.push({...it,_w:+w,_i:i}));Object.defineProperty(DB,k,{value:a,enumerable:false,writable:true,configurable:true})})})();
 function record(q,ok){const E=errs(),it=DB[q.ref.w][q.ref.i],r=it._w?{w:it._w,i:it._i,dir:q.ref.dir}:q.ref,k=`${r.w}|${r.i}|${r.dir}`;if(ok)delete E[k];else E[k]=r;LS.set('errs',E)}
 function vHome(){
   const sp=TERM!=='reg',sc=scores(),me=Object.values(errs()).filter(r=>inT(r.w)).length,ws=WEEKS.map((t,k)=>k+1).filter(inT),tot=ws.reduce((a,w)=>a+DB[w].length,0),done=ws.filter(w=>sc[w]).length,u=sp?'topic':'week';
@@ -2937,10 +3239,10 @@ function vHome(){
   <div class="cta"><button class="btn big" data-act="overall">Overall Mock Test →</button><button class="btn ghost" data-act="go" data-v="quiz">Choose a ${u}</button><button class="btn ghost" data-act="go" data-v="study">Study reviewer</button></div></section>
   ${termbar()}
   <div class="stats"><div class="stat"><b>${ws.length}</b>${u}s</div><div class="stat"><b>${tot}</b>items</div><div class="stat"><b>${done}/${ws.length}</b>attempted</div><div class="stat"><b>${me}</b>to review</div></div>
-  <h2 class="sec">Progress · ${TN()}</h2><div class="pmap">${ws.map(w=>{const s=sc[w];return`<button class="pm ${s?s.best>=80?'g':s.best>=50?'m':'l':''}" data-act="week" data-v="${w}"><b>${w>=500?w-500:w>=400?w-400:w>=300?w-300:w>=200?w-200:w>=100?w-100:sp?w-9:w}</b><small>${s?s.best+'%':'new'}</small></button>`}).join('')}</div>
+  <h2 class="sec">Progress · ${TN()}</h2><div class="pmap">${ws.map(w=>{const s=sc[w];return`<button class="pm ${s?s.best>=80?'g':s.best>=50?'m':'l':''}" data-act="week" data-v="${w}"><b>${w>=600?w-600:w>=500?w-500:w>=400?w-400:w>=300?w-300:w>=200?w-200:w>=100?w-100:sp?w-9:w}</b><small>${s?s.best+'%':'new'}</small></button>`}).join('')}</div>
   ${me?`<p style="margin-top:18px"><button class="btn alt" data-act="go" data-v="errors">Review ${me} mistake${me>1?'s':''} →</button></p>`:''}`}
 function vQuiz(){
-  const sc=scores(),sp=TERM!=='reg',ow=TERM==='fp'?599:TERM==='fm'?499:TERM==='lc'?399:TERM==='pk'?299:TERM==='mk'?199:sp?99:-1,os=sc[ow],u=sp?'topic':'week';
+  const sc=scores(),sp=TERM!=='reg',ow=TERM==='fp'?599:TERM==='fm'?499:TERM==='lc'?(QM==='a'?699:399):TERM==='pk'?299:TERM==='mk'?199:sp?99:-1,os=sc[ow],u=sp?'topic':'week';
   return`<h1>${TN()}</h1><p class="sub">Take a random exam from everything, or open one ${u}.</p>
   <button class="card ov" data-act="overall"><div><div class="wk">Overall · random mix</div><h3>Overall Mock Test</h3><p class="sub">Random questions from every ${u}. Choose 30, 60, 90 or all.</p></div><span class="go">${os?'Best '+os.best+'%':'Start →'}</span></button>
   <h2 class="sec">${sp?'Topics':'Weeks'}</h2><div class="grid">`+
@@ -3024,6 +3326,39 @@ document.addEventListener('click',e=>{
   else if(a==='rexp'||a==='rcol')document.querySelectorAll('.rv').forEach(d=>d.open=a==='rexp');
   else if(a==='rmark'){const R=rread();if(R[v])delete R[v];else R[v]=1;LS.set('rread',R);b.className='btn'+(R[v]?' alt':'');b.textContent=R[v]?'✓ Marked as read':'Mark as read'}
 });
+
+/* ============ LCS arranged reviewer tab ============ */
+const ARR=JSON.parse(document.getElementById('arrdata').textContent);
+function vArr(){
+  return`<h1>Arranged Reviewer</h1><div class="sub">${ARR.intro}</div><div class="arr-go"><button class="btn" data-act="arrquiz">Take the Arranged Reviewer Quiz →</button></div>
+  <div class="arr-h"><button class="btn alt" data-act="aexp">Expand all</button><button class="btn alt" data-act="acol">Collapse all</button></div>`+
+  ARR.secs.map((s,k)=>`<details class="arr-d" id="ar${k}"><summary>${s.t}</summary><div class="arr-b">${s.h}</div></details>`).join('')}
+VIEWS.arr=vArr;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;
+  if(a==='arrquiz'){QM='a';LS.set('qm','a');go('quiz');return}
+  if(a==='aexp'||a==='acol')document.querySelectorAll('.arr-d').forEach(d=>d.open=a==='aexp')});
+render=function(){
+  $('#app').innerHTML=crumbs()+(['quiz','errors','study'].includes(V.name)?termbar():'')+VIEWS[V.name]();
+  const grp={quiz:'quiz',week:'quiz',setup:'quiz',play:'quiz',result:'quiz',flash:'quiz',terms:'quiz',study:'study',read:'study',arr:'arr',errors:'errors',credits:'credits'}[V.name];
+  const tabs=[['quiz',' Quiz'],['study',' Reviewer']];if(TERM==='lc')tabs.push(['arr',' Arranged Reviewer']);tabs.push(['errors',' Reset'],['credits',' Credits']);
+  $('#nav').innerHTML=tabs.map(([v,l])=>`<button class="tab ${grp===v?'on':''}" data-act="go" data-v="${v}">${l}</button>`).join('');
+  if(V.name==='play'&&S.cfg.fmt==='id'){const i=$('#ans');if(i&&!i.disabled)i.focus()}};
+
+/* ============ LCS: second quiz tab (Arranged Reviewer) ============ */
+var QM=LS.get('qm','o');
+function qmbar(){
+  if(V.name==='study'||V.name==='read')return'';
+  return`<div class="terms"><button class="${QM!=='a'?'on':''}" data-act="qm" data-v="o">Original Quiz<small>Topics 1–8</small></button><button class="${QM==='a'?'on':''}" data-act="qm" data-v="a">Arranged Reviewer Quiz<small>Topics 1–8 + Key Distinctions &amp; Formulas</small></button></div>`}
+const inT0=inT;
+inT=function(w){
+  if(TERM==='lc'){const a=w>=600;if(a!==(QM==='a')&&w>=300&&w<700)return false}
+  return inT0(w)};
+const render0=render;
+render=function(){
+  const keep=QM;if(V.name==='study'||V.name==='read')QM='o';
+  try{render0()}finally{QM=keep}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act="qm"]');if(!b)return;
+  QM=b.dataset.v==='a'?'a':'o';LS.set('qm',QM);render()});
 render();
 </script>
 
